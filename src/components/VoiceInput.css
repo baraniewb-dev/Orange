@@ -1,0 +1,63 @@
+.voice-input {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.mic-button {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid #00d4ff;
+  background: linear-gradient(135deg, rgba(0, 212, 255, 0.2), rgba(0, 136, 204, 0.1));
+  color: #00d4ff;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 20px rgba(0, 212, 255, 0.3);
+  font-family: 'Courier New', monospace;
+}
+
+.mic-button:hover {
+  box-shadow: 0 0 30px rgba(0, 212, 255, 0.6);
+  border-color: #00ff88;
+}
+
+.mic-button.listening {
+  background: linear-gradient(135deg, rgba(0, 212, 255, 0.4), rgba(0, 136, 204, 0.2));
+  border-color: #ff6b6b;
+  animation: pulse-button 1s ease-in-out infinite;
+  box-shadow: 0 0 40px rgba(255, 107, 107, 0.6);
+}
+
+@keyframes pulse-button {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+.mic-icon {
+  font-size: 40px;
+}
+
+.transcript {
+  color: #00ff88;
+  font-size: 14px;
+  max-width: 400px;
+  text-align: center;
+  padding: 10px 20px;
+  border: 1px solid rgba(0, 255, 136, 0.3);
+  border-radius: 4px;
+  background: rgba(0, 255, 136, 0.05);
+}
